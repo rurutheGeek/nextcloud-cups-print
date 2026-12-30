@@ -2,6 +2,8 @@
 
 Print files from the Nextcloud Files app through a small CUPS relay.
 
+![The print dialog](screenshots/print.png)
+
 This repository contains two parts that belong together:
 
 | Directory | Part |
@@ -120,6 +122,9 @@ docker build -t cups-print-relay:dev server/
 The bundle in `js/` is committed because Nextcloud does not build apps on
 install. CI rebuilds it and fails when the committed file is stale.
 
+The screenshots are taken by the *Screenshots* workflow from a throwaway
+Nextcloud with invented sample files (`tools/screenshots/`).
+
 For a real-instance check, copy the repository into
 `custom_apps/cups_print/` of a Nextcloud 33+ installation, run
 `occ app:enable cups_print` and use *Administration settings → CUPS Print*.
@@ -173,6 +178,8 @@ GitHub release.
 Nextcloud の Files アプリに「印刷」アクションを追加する `cups_print` アプリと、
 その受け先となる小さな CUPS 中継API（`server/`、Python 標準ライブラリのみ）の
 リポジトリです。
+
+![印刷の画面](screenshots/print-ja.png)
 
 - 中継APIは `docker compose up -d` で起動し、`PRINT_API_TOKEN`・`PRINT_QUEUE`・
   `CUPS_SERVER` を `.env` で設定します

@@ -55,6 +55,7 @@ PDF・PNG・JPEG・テキストを選ぶと、CUPSサーバーの隣で動く小
 	<website>https://github.com/rurutheGeek/nextcloud-cups-print</website>
 	<bugs>https://github.com/rurutheGeek/nextcloud-cups-print/issues</bugs>
 	<repository>https://github.com/rurutheGeek/nextcloud-cups-print</repository>
+	<screenshot>https://raw.githubusercontent.com/rurutheGeek/nextcloud-cups-print/main/screenshots/print.png</screenshot>
 	<dependencies>
 		<php min-version="8.1"/>
 		<nextcloud min-version="33" max-version="36"/>
